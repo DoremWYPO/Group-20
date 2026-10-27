@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_Yj2yENHxEfG5NtVkld2WPQ" name="CW">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_Ymz_cNHxEfG5NtVkld2WPQ">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Artifact" xmi:id="_j1EAkNHxEfG5NtVkld2WPQ" name="Artifact2" useCase="_oHhUQNHxEfG5NtVkld2WPQ">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_oHhUQNHxEfG5NtVkld2WPQ" name="UseCase1" subject="_j1EAkNHxEfG5NtVkld2WPQ"/>
+  </packagedElement>
+</uml:Model>
