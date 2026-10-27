@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_Bd8-wNH3EfGjz4hvOObYMg" type="UseCase" name="new cw uml" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_CvVuINH3EfGjz4hvOObYMg" type="Actor_Shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_CvjwkNH3EfGjz4hvOObYMg" type="Actor_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_CvjwkdH3EfGjz4hvOObYMg" y="15"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_CvjwktH3EfGjz4hvOObYMg" type="Actor_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Cvjwk9H3EfGjz4hvOObYMg" x="20" y="100"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_CvjwlNH3EfGjz4hvOObYMg" type="Actor_QualifiedNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_CvkXoNH3EfGjz4hvOObYMg" x="20" y="80"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_CvkXodH3EfGjz4hvOObYMg" type="Actor_FloatingNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_CvkXotH3EfGjz4hvOObYMg" y="15"/>
+    </children>
+    <element xmi:type="uml:Actor" href="CW%20G20%20UML.uml#_CvPAcNH3EfGjz4hvOObYMg"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CvVuIdH3EfGjz4hvOObYMg" x="940" y="420"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_beCcgNH3EfGjz4hvOObYMg" type="Classifier_SubjectShape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_beCcgtH3EfGjz4hvOObYMg" type="Classifier_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_beCcg9H3EfGjz4hvOObYMg" type="Classifier_FloatingNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_beCchNH3EfGjz4hvOObYMg" y="15"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_beDDkNH3EfGjz4hvOObYMg" type="Classifier_UseCaseCompartment">
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_beDDkdH3EfGjz4hvOObYMg"/>
+    </children>
+    <element xmi:type="uml:Actor" href="CW%20G20%20UML.uml#_bd_ZMNH3EfGjz4hvOObYMg"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_beCcgdH3EfGjz4hvOObYMg" x="1040" y="400" width="241" height="81"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_Bd8-wdH3EfGjz4hvOObYMg" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_Bd8-wtH3EfGjz4hvOObYMg"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_Bd8-w9H3EfGjz4hvOObYMg" diagramKindId="org.eclipse.papyrus.uml.diagram.useCase">
+    <owner xmi:type="uml:Model" href="CW%20G20%20UML.uml#_4ZBakNH2EfGjz4hvOObYMg"/>
+  </styles>
+  <element xmi:type="uml:Model" href="CW%20G20%20UML.uml#_4ZBakNH2EfGjz4hvOObYMg"/>
+</notation:Diagram>

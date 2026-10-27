@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_4ZBakNH2EfGjz4hvOObYMg" name="CW G20 UML">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_4gQD8NH2EfGjz4hvOObYMg">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_CvPAcNH3EfGjz4hvOObYMg" name="tim"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_bd_ZMNH3EfGjz4hvOObYMg" name="Actor3"/>
+</uml:Model>
