@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_NEg3UO_1EfGkrat_vS2M1w" name="model3">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_NMGtEO_1EfGkrat_vS2M1w">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Class" xmi:id="_k8rJ0O_2EfGkrat_vS2M1w" name="AllocationController">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_U2QGkO_7EfGBmtXjfUWPtQ" name="allocation service" type="_oEeoQO_2EfGkrat_vS2M1w" association="_U2LOEO_7EfGBmtXjfUWPtQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_U2TJ4O_7EfGBmtXjfUWPtQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_U2Tw8O_7EfGBmtXjfUWPtQ" value="1"/>
+    </ownedAttribute>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_fMYz8O_7EfGBmtXjfUWPtQ" client="_k8rJ0O_2EfGkrat_vS2M1w" supplier="_NemD4O_4EfGkrat_vS2M1w" contract="_NemD4O_4EfGkrat_vS2M1w"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_oEeoQO_2EfGkrat_vS2M1w" name="AllocationService">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_WadEQu_7EfGBmtXjfUWPtQ" name="compatibility cluster" type="_rjQcQO_2EfGkrat_vS2M1w" association="_Wab2IO_7EfGBmtXjfUWPtQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_WadrUO_7EfGBmtXjfUWPtQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_WadrUe_7EfGBmtXjfUWPtQ" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_W0FsQe_7EfGBmtXjfUWPtQ" name="allocationrun" type="_bU_WgO_5EfGkrat_vS2M1w" association="_W0EeIO_7EfGBmtXjfUWPtQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_W0FsQu_7EfGBmtXjfUWPtQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_W0GTUO_7EfGBmtXjfUWPtQ" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_XNtGIO_7EfGBmtXjfUWPtQ" name="weightedmatchingstrategy&#xA;" type="_Zj1h8O_5EfGkrat_vS2M1w" association="_XNr4AO_7EfGBmtXjfUWPtQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_XNtGIe_7EfGBmtXjfUWPtQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_XNtGIu_7EfGBmtXjfUWPtQ" value="1"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Avq9YO_8EfGBmtXjfUWPtQ" name="createRun"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_B16zwO_8EfGBmtXjfUWPtQ" name="applyReassignment"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_EbFfMO_8EfGBmtXjfUWPtQ" name="executeRun"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_FkpvUO_8EfGBmtXjfUWPtQ" name="issueOffers"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_rjQcQO_2EfGkrat_vS2M1w" name="CompatibilityClusterer">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_To1mUO_9EfGBmtXjfUWPtQ" name="clusterApplicants"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_UiJz8O_9EfGBmtXjfUWPtQ" name="ruleBasedClustering"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_NemD4O_4EfGkrat_vS2M1w" name="IAllocation">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_W39nAO_4EfGkrat_vS2M1w" name="startAllocationRun"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_4PwKwO_7EfGBmtXjfUWPtQ" name="getRunStatus"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_aAd2wO_9EfGBmtXjfUWPtQ" name="getProposedAllocations"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_cAWq4O_9EfGBmtXjfUWPtQ" name="lockAllocation"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_c8VK8O_9EfGBmtXjfUWPtQ" name="reassignAllocation"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_d1HNEO_9EfGBmtXjfUWPtQ" name="confirmOffers"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_Zj1h8O_5EfGkrat_vS2M1w" name="WeightedMatchingStrategy&#xA;">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_btgc0O_8EfGBmtXjfUWPtQ" name="allocate"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_dr9GgO_8EfGBmtXjfUWPtQ" name="scoreMatch"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_bU_WgO_5EfGkrat_vS2M1w" name="AllocationRun">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_alPpsO_7EfGBmtXjfUWPtQ" name="allocation" type="_boQ30O_5EfGkrat_vS2M1w" aggregation="composite" association="_alMmYO_7EfGBmtXjfUWPtQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_alPpse_7EfGBmtXjfUWPtQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_alQQwO_7EfGBmtXjfUWPtQ" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_e16YMO_8EfGBmtXjfUWPtQ" name="runId"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_l0HgcO_8EfGBmtXjfUWPtQ" name="status"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_oP2jEO_8EfGBmtXjfUWPtQ" name="markFailed"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_qHMfMO_8EfGBmtXjfUWPtQ" name="markAwaitingReview"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_uoI60O_8EfGBmtXjfUWPtQ" name="markConfirmed"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_boQ30O_5EfGkrat_vS2M1w" name="Allocation">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_YggKwe_7EfGBmtXjfUWPtQ" name="applicant" type="_SLM1kO_7EfGBmtXjfUWPtQ" association="_Yge8oO_7EfGBmtXjfUWPtQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_YggKwu_7EfGBmtXjfUWPtQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_YggKw-_7EfGBmtXjfUWPtQ" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Y6Kn8u_7EfGBmtXjfUWPtQ" name="bed" type="_NsMToO_7EfGBmtXjfUWPtQ" association="_Y6KA4O_7EfGBmtXjfUWPtQ">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Y6LPAO_7EfGBmtXjfUWPtQ"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Y6LPAe_7EfGBmtXjfUWPtQ" value="1"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_-z-3UO_8EfGBmtXjfUWPtQ" name="allocationId"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Akt1IO_9EfGBmtXjfUWPtQ" name="bedId"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_8xUcAO_8EfGBmtXjfUWPtQ" name="reassign"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_NsMToO_7EfGBmtXjfUWPtQ" name="Bed">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_F4ifMO_9EfGBmtXjfUWPtQ" name="bedId"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_IqAhQO_9EfGBmtXjfUWPtQ" name="roomType"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_SLM1kO_7EfGBmtXjfUWPtQ" name="Applicant">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_CP92AO_9EfGBmtXjfUWPtQ" name="applicantId"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_EGqR4O_9EfGBmtXjfUWPtQ" name="priorityScore"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_U2LOEO_7EfGBmtXjfUWPtQ" memberEnd="_U2QGkO_7EfGBmtXjfUWPtQ _U2Tw8e_7EfGBmtXjfUWPtQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_U2ORYO_7EfGBmtXjfUWPtQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_U2O4cO_7EfGBmtXjfUWPtQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_U2Tw8e_7EfGBmtXjfUWPtQ" name="allocation controller" type="_k8rJ0O_2EfGkrat_vS2M1w" association="_U2LOEO_7EfGBmtXjfUWPtQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Wab2IO_7EfGBmtXjfUWPtQ" memberEnd="_WadEQu_7EfGBmtXjfUWPtQ _WadrUu_7EfGBmtXjfUWPtQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_WadEQO_7EfGBmtXjfUWPtQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_WadEQe_7EfGBmtXjfUWPtQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_WadrUu_7EfGBmtXjfUWPtQ" name="allocation service" type="_oEeoQO_2EfGkrat_vS2M1w" association="_Wab2IO_7EfGBmtXjfUWPtQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_W0EeIO_7EfGBmtXjfUWPtQ" memberEnd="_W0FsQe_7EfGBmtXjfUWPtQ _W0GTUe_7EfGBmtXjfUWPtQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_W0FFMO_7EfGBmtXjfUWPtQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_W0FsQO_7EfGBmtXjfUWPtQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_W0GTUe_7EfGBmtXjfUWPtQ" name="allocation service" type="_oEeoQO_2EfGkrat_vS2M1w" association="_W0EeIO_7EfGBmtXjfUWPtQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_XNr4AO_7EfGBmtXjfUWPtQ" memberEnd="_XNtGIO_7EfGBmtXjfUWPtQ _XNtGI-_7EfGBmtXjfUWPtQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_XNsfEO_7EfGBmtXjfUWPtQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_XNsfEe_7EfGBmtXjfUWPtQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_XNtGI-_7EfGBmtXjfUWPtQ" name="allocation service" type="_oEeoQO_2EfGkrat_vS2M1w" association="_XNr4AO_7EfGBmtXjfUWPtQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Yge8oO_7EfGBmtXjfUWPtQ" memberEnd="_YggKwe_7EfGBmtXjfUWPtQ _YggKxO_7EfGBmtXjfUWPtQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_YgfjsO_7EfGBmtXjfUWPtQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_YggKwO_7EfGBmtXjfUWPtQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_YggKxO_7EfGBmtXjfUWPtQ" name="allocation" type="_boQ30O_5EfGkrat_vS2M1w" association="_Yge8oO_7EfGBmtXjfUWPtQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Y6KA4O_7EfGBmtXjfUWPtQ" memberEnd="_Y6Kn8u_7EfGBmtXjfUWPtQ _Y6LPAu_7EfGBmtXjfUWPtQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Y6Kn8O_7EfGBmtXjfUWPtQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Y6Kn8e_7EfGBmtXjfUWPtQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Y6LPAu_7EfGBmtXjfUWPtQ" name="allocation" type="_boQ30O_5EfGkrat_vS2M1w" association="_Y6KA4O_7EfGBmtXjfUWPtQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_alMmYO_7EfGBmtXjfUWPtQ" memberEnd="_alPpsO_7EfGBmtXjfUWPtQ _alQQwe_7EfGBmtXjfUWPtQ">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_alPCoO_7EfGBmtXjfUWPtQ" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_alPCoe_7EfGBmtXjfUWPtQ" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_alQQwe_7EfGBmtXjfUWPtQ" name="allocationrun" type="_bU_WgO_5EfGkrat_vS2M1w" association="_alMmYO_7EfGBmtXjfUWPtQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_IVAFIO_-EfGBmtXjfUWPtQ" name="IMLInference">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Y28NcO_-EfGBmtXjfUWPtQ" name="predictCompatibility"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_KEynwO_-EfGBmtXjfUWPtQ" name="IApplicantPool">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_RqsCIO_-EfGBmtXjfUWPtQ" name="getApprovedApplicants"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_L0tGMO_-EfGBmtXjfUWPtQ" name="IRoomInventory">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_UhnL8O_-EfGBmtXjfUWPtQ" name="getAvailableBeds"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Vd0VgO_-EfGBmtXjfUWPtQ" name="isBedAvailable"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_WZjlAO_-EfGBmtXjfUWPtQ" name="reserveBeds"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_hqqs4O_-EfGBmtXjfUWPtQ" client="_oEeoQO_2EfGkrat_vS2M1w" supplier="_KEynwO_-EfGBmtXjfUWPtQ"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_ihmU4O_-EfGBmtXjfUWPtQ" client="_oEeoQO_2EfGkrat_vS2M1w" supplier="_L0tGMO_-EfGBmtXjfUWPtQ"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_kZcAQO_-EfGBmtXjfUWPtQ" client="_rjQcQO_2EfGkrat_vS2M1w" supplier="_IVAFIO_-EfGBmtXjfUWPtQ"/>
+</uml:Model>
